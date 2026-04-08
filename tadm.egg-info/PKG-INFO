@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: tadm
+Version: 0.1.0
+Summary: Termux Advanced Download Manager — aria2c + yt-dlp with Android lifecycle awareness
+Classifier: Environment :: Console
+Classifier: Operating System :: Android
+Classifier: Topic :: Internet :: File Transfer Protocol (FTP)
+Requires-Python: >=3.8
+Dynamic: classifier
+Dynamic: requires-python
+Dynamic: summary

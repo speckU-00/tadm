@@ -1,0 +1,15 @@
+README.md
+setup.py
+tadm/__init__.py
+tadm/__main__.py
+tadm/android_hooks.py
+tadm/aria2c.py
+tadm/config.py
+tadm/core.py
+tadm/db.py
+tadm/router.py
+tadm.egg-info/PKG-INFO
+tadm.egg-info/SOURCES.txt
+tadm.egg-info/dependency_links.txt
+tadm.egg-info/entry_points.txt
+tadm.egg-info/top_level.txt

@@ -1,0 +1,2 @@
+[console_scripts]
+tadm = tadm.__main__:main
